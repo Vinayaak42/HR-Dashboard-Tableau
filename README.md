@@ -15,7 +15,7 @@
 
 ## 🖼️ Dashboard Preview
 
-![HR Dashboard preview](images/dashboard-preview.png)
+![HR Dashboard preview](https://github.com/Vinayaak42/HR-Dashboard-Tableau/blob/main/HR_Dashboard.png)
 
 ---
 
